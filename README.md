@@ -35,6 +35,10 @@ drill-down links to Solscan token pages, and the watchlist can connect a Phantom
 wallet read-only (public key only — no signing, no transactions).
 
 ## Screenshots
-_TODO before submit: add 2–4 screenshots/GIF of the dashboard._
+![Survival board + narrative rotation](docs/shot-1-survival-narrative.png)
+![Drill-down + trending + watchlist](docs/shot-2-drilldown-trending.png)
+![Full dashboard](docs/shot-3-full-dashboard.png)
+
+Demo video (72s): `docs/demo.mp4`. Live: https://solana-long-tail-radar-xi.vercel.app
 
 Not financial advice.
